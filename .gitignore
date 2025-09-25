@@ -1,0 +1,17 @@
+# Python
+backend/backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Node / Express
+express/node_modules/
+front/node_modules/
+front/build/
+front/dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
